@@ -38,6 +38,8 @@ Libraries/Infra/Ssw/TC3xx/Tricore \
 Libraries/iLLD/TC3xx/Tricore/Cpu/Irq \
 Libraries/iLLD/TC3xx/Tricore/Cpu/Std \
 Libraries/iLLD/TC3xx/Tricore/Cpu/Trap \
+Libraries/iLLD/TC3xx/Tricore/Evadc/Adc \
+Libraries/iLLD/TC3xx/Tricore/Evadc/Std \
 Libraries/iLLD/TC3xx/Tricore/Gtm/Std \
 Libraries/iLLD/TC3xx/Tricore/Gtm/Tom/Pwm \
 Libraries/iLLD/TC3xx/Tricore/Mtu/Std \

@@ -156,7 +156,7 @@
            <Area></Area>
            <Load>true</Load>
            <OverrideMemArea>false</OverrideMemArea>
-           <Path>..\..\..\TriCore Debug (TASKING)\MOTORBLDCcontrol.elf</Path>
+           <Path>..\..\..\TriCore Debug (TASKING)\POTOMOTOR.elf</Path>
            <PgmDestination>memory</PgmDestination>
            <TargetDir></TargetDir>
            <UseDefaultMSID>true</UseDefaultMSID>
@@ -264,7 +264,7 @@
            <Area></Area>
            <Load>true</Load>
            <OverrideMemArea>false</OverrideMemArea>
-           <Path>..\..\..\TriCore Debug (TASKING)\MOTORBLDCcontrol.elf</Path>
+           <Path>..\..\..\TriCore Debug (TASKING)\POTOMOTOR.elf</Path>
            <PgmDestination>memory</PgmDestination>
            <TargetDir></TargetDir>
            <UseDefaultMSID>true</UseDefaultMSID>
@@ -583,7 +583,7 @@
         <CustomReturn></CustomReturn>
        </CallFrameNone>
        <CallFrameRange>
-        <CallFrameLocation>7012352</CallFrameLocation>
+        <CallFrameLocation>1835888451</CallFrameLocation>
         <CallFrameLocationAddr>
          <ContentAddress></ContentAddress>
          <ContentSize></ContentSize>
@@ -596,7 +596,7 @@
       <PersistentVars>
        <PersistentVariables>Stack</PersistentVariables>
        <PersistentVariablesRange>
-        <PersistentVariablesLocation>Symbol</PersistentVariablesLocation>
+        <PersistentVariablesLocation>1884249138</PersistentVariablesLocation>
         <PersistentVariablesLocationAddr>
          <ContentAddress></ContentAddress>
          <ContentSize></ContentSize>

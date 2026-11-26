@@ -1,6 +1,6 @@
 	; Module start
 	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
-	.compiler_invocation	"ctc -f cc28744a --dep-file=Configurations/Debug/sync_on_halt.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc37x -D__CPU_TC37X__ --core=tc1.6.2 --fp-model=+float -D__CPU__=tc37x -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Configurations -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Platform -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Sfr -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Sfr\\\\TC37x -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Ssw -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Service -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Service\\\\CpuGeneric -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Irq -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Trap -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Tom -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src\\\\Std -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_Impl -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap -IC:\\\\Users\\\\hirah\\\\OneDrive\\\\Desktop\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\\\MOTORBLDCcontrol\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap\\\\TC37x -g2 -w544 -w557 -w508 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2012 -o Configurations/Debug/sync_on_halt.src ../Configurations/Debug/sync_on_halt.c"
+	.compiler_invocation	"ctc -f cc28540a --dep-file=Configurations/Debug/sync_on_halt.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc37x -D__CPU_TC37X__ --core=tc1.6.2 --fp-model=+float -D__CPU__=tc37x -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Configurations -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Platform -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Sfr -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Sfr\\\\TC37x -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Ssw -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Service -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Service\\\\CpuGeneric -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Irq -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Trap -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Evadc -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Evadc\\\\Adc -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Evadc\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Tom -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src\\\\Std -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_Impl -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap -IC:\\\\Users\\\\hirah\\\\AURIX-v1.10.36-workspace\\\\POTOMOTOR\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap\\\\TC37x -g2 -w544 -w557 -w508 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2012 -o Configurations/Debug/sync_on_halt.src ../Configurations/Debug/sync_on_halt.c"
 	.compiler_name		"ctc"
 	;source	'../Configurations/Debug/sync_on_halt.c'
 
@@ -125,7 +125,7 @@ _sync_on_halt_ucx:	.type	object
 	.sdecl	'.debug_info',debug
 	.sect	'.debug_info'
 .L11:
-	.word	548
+	.word	477
 	.half	3
 	.word	.L12
 	.byte	4
@@ -133,31 +133,30 @@ _sync_on_halt_ucx:	.type	object
 	.byte	1
 	.byte	'../Configurations/Debug/sync_on_halt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\hirah\\OneDrive\\Desktop\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\MOTORBLDCcontrol\\TriCore Debug (TASKING)\\',0
-	.byte	12,1
+	.byte	'C:\\Users\\hirah\\AURIX-v1.10.36-workspace\\POTOMOTOR\\TriCore Debug (TASKING)\\',0,12,1
 	.word	.L13
 	.byte	2
 	.byte	'unsigned char',0,1,8
 .L30:
 	.byte	3
-	.word	280
+	.word	209
 	.byte	4
 	.byte	'__cacheiwi',0,1,1,1,1,5
 	.byte	'p',0
-	.word	297
+	.word	226
 	.byte	0,2
 	.byte	'int',0,4,5,4
 	.byte	'__mtcr',0,1,1,1,1,6
-	.word	326
+	.word	255
 	.byte	6
-	.word	326
+	.word	255
 	.byte	0,7
-	.word	326
+	.word	255
 	.byte	8
 	.byte	'__mfcr',0
-	.word	356
+	.word	285
 	.byte	1,1,1,1,6
-	.word	326
+	.word	255
 	.byte	0,9
 	.byte	'__debug',0,1,1,1,1,9
 	.byte	'__nop',0,1,1,1,1,9
@@ -168,21 +167,21 @@ _sync_on_halt_ucx:	.type	object
 	.byte	'unsigned int',0,4,7,2
 	.byte	'short int',0,2,5,10
 	.byte	'__wchar_t',0,1,1,1
-	.word	449
+	.word	378
 	.byte	10
 	.byte	'__size_t',0,1,1,1
-	.word	433
+	.word	362
 	.byte	10
 	.byte	'__ptrdiff_t',0,1,1,1
-	.word	326
+	.word	255
 	.byte	11,1,3
-	.word	517
+	.word	446
 	.byte	10
 	.byte	'__codeptr',0,1,1,1
-	.word	519
+	.word	448
 .L35:
 	.byte	12,64
-	.word	433
+	.word	362
 	.byte	13,15,0,0
 	.sdecl	'.debug_abbrev',debug
 	.sect	'.debug_abbrev'
@@ -206,14 +205,13 @@ _sync_on_halt_ucx:	.type	object
 	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_end')
 	.sect	'.debug_info'
 .L14:
-	.word	333
+	.word	262
 	.half	3
 	.word	.L15
 	.byte	4,1
 	.byte	'../Configurations/Debug/sync_on_halt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\hirah\\OneDrive\\Desktop\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\MOTORBLDCcontrol\\TriCore Debug (TASKING)\\',0
-	.byte	12,1
+	.byte	'C:\\Users\\hirah\\AURIX-v1.10.36-workspace\\POTOMOTOR\\TriCore Debug (TASKING)\\',0,12,1
 	.word	.L17,.L16
 	.byte	2
 	.word	.L10
@@ -256,14 +254,13 @@ _sync_on_halt_ucx:	.type	object
 	.sdecl	'.debug_info',debug,cluster('_sync_on_halt')
 	.sect	'.debug_info'
 .L19:
-	.word	400
+	.word	329
 	.half	3
 	.word	.L20
 	.byte	4,1
 	.byte	'../Configurations/Debug/sync_on_halt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\hirah\\OneDrive\\Desktop\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\MOTORBLDCcontrol\\TriCore Debug (TASKING)\\',0
-	.byte	12,1
+	.byte	'C:\\Users\\hirah\\AURIX-v1.10.36-workspace\\POTOMOTOR\\TriCore Debug (TASKING)\\',0,12,1
 	.word	.L22,.L21
 	.byte	2
 	.word	.L10
@@ -361,14 +358,13 @@ _sync_on_halt_ucx:	.type	object
 	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_lcx')
 	.sect	'.debug_info'
 .L24:
-	.word	311
+	.word	240
 	.half	3
 	.word	.L25
 	.byte	4,1
 	.byte	'../Configurations/Debug/sync_on_halt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\hirah\\OneDrive\\Desktop\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\MOTORBLDCcontrol\\TriCore Debug (TASKING)\\',0
-	.byte	12,1,2
+	.byte	'C:\\Users\\hirah\\AURIX-v1.10.36-workspace\\POTOMOTOR\\TriCore Debug (TASKING)\\',0,12,1,2
 	.word	.L10
 	.byte	3
 	.byte	'_sync_on_halt_lcx',0,1,94,41
@@ -384,14 +380,13 @@ _sync_on_halt_ucx:	.type	object
 	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_ucx')
 	.sect	'.debug_info'
 .L26:
-	.word	311
+	.word	240
 	.half	3
 	.word	.L27
 	.byte	4,1
 	.byte	'../Configurations/Debug/sync_on_halt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\hirah\\OneDrive\\Desktop\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\WS_Solution_ADS_TSK_P05_Tim_INT_V01\\MOTORBLDCcontrol\\TriCore Debug (TASKING)\\',0
-	.byte	12,1,2
+	.byte	'C:\\Users\\hirah\\AURIX-v1.10.36-workspace\\POTOMOTOR\\TriCore Debug (TASKING)\\',0,12,1,2
 	.word	.L10
 	.byte	3
 	.byte	'_sync_on_halt_ucx',0,1,95,41

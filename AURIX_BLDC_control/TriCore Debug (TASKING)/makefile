@@ -17,6 +17,8 @@ RM := rm -rf
 -include Libraries/iLLD/TC3xx/Tricore/Mtu/Std/subdir.mk
 -include Libraries/iLLD/TC3xx/Tricore/Gtm/Tom/Pwm/subdir.mk
 -include Libraries/iLLD/TC3xx/Tricore/Gtm/Std/subdir.mk
+-include Libraries/iLLD/TC3xx/Tricore/Evadc/Std/subdir.mk
+-include Libraries/iLLD/TC3xx/Tricore/Evadc/Adc/subdir.mk
 -include Libraries/iLLD/TC3xx/Tricore/Cpu/Trap/subdir.mk
 -include Libraries/iLLD/TC3xx/Tricore/Cpu/Std/subdir.mk
 -include Libraries/iLLD/TC3xx/Tricore/Cpu/Irq/subdir.mk
@@ -63,44 +65,44 @@ $(wildcard ../makefile.init) \
 $(wildcard ../makefile.targets) \
 
 
-BUILD_ARTIFACT_NAME := MOTORBLDCcontrol
+BUILD_ARTIFACT_NAME := POTOMOTOR
 BUILD_ARTIFACT_EXTENSION := elf
 BUILD_ARTIFACT_PREFIX :=
 BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ARTIFACT_EXTENSION),.$(BUILD_ARTIFACT_EXTENSION),)
 
 # Add inputs and outputs from these tool invocations to the build variables 
 SECONDARY_SIZE += \
-MOTORBLDCcontrol.siz \
+POTOMOTOR.siz \
 
 
 # All Target
 all: main-build
 
 # Main-build Target
-main-build: MOTORBLDCcontrol.elf secondary-outputs
+main-build: POTOMOTOR.elf secondary-outputs
 
 # Tool invocations
-MOTORBLDCcontrol.elf: $(OBJS) makefile $(OPTIONAL_TOOL_DEPS) .MOTORBLDCcontrol.elf.opt
+POTOMOTOR.elf: $(OBJS) makefile $(OPTIONAL_TOOL_DEPS) .POTOMOTOR.elf.opt
 	@echo 'Building target: $@'
 	@echo 'Invoking: TASKING Linker'
-	cctc -f .MOTORBLDCcontrol.elf.opt
+	cctc -f .POTOMOTOR.elf.opt
 	@echo 'Finished building target: $@'
 	@echo ' '
 
-.MOTORBLDCcontrol.elf.opt:
-	@argfile .MOTORBLDCcontrol.elf.opt --lsl-file="../Lcf_Tasking_Tricore_Tc.lsl" -Wl-Oc -Wl-OL -Wl-Ot -Wl-Ox -Wl-Oy -Wl--map-file="MOTORBLDCcontrol.map" -Wl-mc -Wl-mf -Wl-mi -Wl-mk -Wl-ml -Wl-mm -Wl-md -Wl-mr -Wl-mu --no-warnings= -Wl--error-limit=42 --fp-model=3 -lrt --lsl-core=vtc --exceptions --strict --anachronisms --force-c++ -Ctc37x -o"MOTORBLDCcontrol.elf" -Wl-o"MOTORBLDCcontrol.hex:IHEX" $(OBJS)
+.POTOMOTOR.elf.opt:
+	@argfile .POTOMOTOR.elf.opt --lsl-file="../Lcf_Tasking_Tricore_Tc.lsl" -Wl-Oc -Wl-OL -Wl-Ot -Wl-Ox -Wl-Oy -Wl--map-file="POTOMOTOR.map" -Wl-mc -Wl-mf -Wl-mi -Wl-mk -Wl-ml -Wl-mm -Wl-md -Wl-mr -Wl-mu --no-warnings= -Wl--error-limit=42 --fp-model=3 -lrt --lsl-core=vtc --exceptions --strict --anachronisms --force-c++ -Ctc37x -o"POTOMOTOR.elf" -Wl-o"POTOMOTOR.hex:IHEX" $(OBJS)
 
-.PHONY: .MOTORBLDCcontrol.elf.opt
+.PHONY: .POTOMOTOR.elf.opt
 
-MOTORBLDCcontrol.siz: MOTORBLDCcontrol.elf makefile $(OPTIONAL_TOOL_DEPS)
+POTOMOTOR.siz: POTOMOTOR.elf makefile $(OPTIONAL_TOOL_DEPS)
 	@echo 'Invoking: Print Size'
-	elfsize  "MOTORBLDCcontrol.elf"
+	elfsize  "POTOMOTOR.elf"
 	@echo 'Finished building: $@'
 	@echo ' '
 
 # Other Targets
 clean:
-	-$(RM) MOTORBLDCcontrol.siz MOTORBLDCcontrol.elf
+	-$(RM) POTOMOTOR.siz POTOMOTOR.elf
 	-@echo ' '
 
 secondary-outputs: $(SECONDARY_SIZE)

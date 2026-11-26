@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.rt.hightec.agent.launcher.launchConfigurationType">
+    <stringAttribute key="ACC_HW" value="DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI"/>
+    <stringAttribute key="ADDITIONAL_AGENT_OPTIONS" value=""/>
+    <booleanAttribute key="ENABLE_AGENTLOG" value="false"/>
+    <booleanAttribute key="ENABLE_FLASHING" value="true"/>
+    <booleanAttribute key="ENABLE_STOPPING" value="true"/>
+    <stringAttribute key="EXECUTABLE_PATH" value="${workspace_loc}/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf"/>
+    <stringAttribute key="PPU_ELF_PATH" value=""/>
+    <stringAttribute key="STOP_FUNCTION" value="core0_main"/>
+    <stringAttribute key="SVD" value="C:/Infineon/AURIX-Studio-1.10.36/build_system/bundled-artefacts-repo/svd/tc37xpd/1.2-3/device.svd"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="POTOMOTOR"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/POTOMOTOR"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="4"/>
+    </listAttribute>
+    <stringAttribute key="org.eclipse.debug.ui.ATTR_LOCATION" value="/POTOMOTOR/POTOMOTOR TriCore Debug (TASKING).launch"/>
+    <stringAttribute key="org.eclipse.debug.ui.ATTR_PROJECT_NAME" value="POTOMOTOR"/>
+    <booleanAttribute key="org.eclipse.debug.ui.ATTR_SHARED" value="true"/>
+    <stringAttribute key="org.eclipse.tcf.debug.MemoryMap" value="[{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;cc10e8b0-86aa-4dd7-abd4-3e6563394161&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;88a49e4e-4a12-4bee-a34a-d8257c7e3b7b&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;40e3a2f4-31b6-4f5f-8596-92da2392ef9a&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 0: CPU0 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;ab819d49-4da5-453e-9489-b06168de8397&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;ae7f0b66-229e-4f95-869f-9254085e0fa2&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 0: CPU0 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;63afa983-f00f-41fe-8d03-65c8cae54995&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;621608ac-9a96-4100-9d1f-83350045f07e&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 0: CPU0 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;b27e57db-08f8-48a7-ac98-c81c9da68bec&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 1: CPU1 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;570e11f3-a934-4fd6-9c22-79ba0b6f6d5e&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 2: CPU2 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;d3c1a95e-a569-4341-9f17-97e3fbfea009&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 0: CPU0 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;bc7cebe2-cc5d-402f-8c5e-23e9cc9ad562&quot;},{&quot;FileName&quot;:&quot;C:/Users/hirah/AURIX-v1.10.36-workspace/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf&quot;,&quot;ID&quot;:&quot;/DAS JDS AURIX LITE KIT V2.0 (TC375) LK989UCI/Core 1: CPU1 TriCore 1.6P&quot;,&quot;Flags&quot;:0,&quot;UUID&quot;:&quot;ab34d25d-c122-4b2b-abfb-90574ab8c4ee&quot;}]"/>
+    <stringAttribute key="org.eclipse.tcf.debug.PeerID" value="TCP:127.0.0.1:1534"/>
+    <stringAttribute key="org.eclipse.tcf.debug.ProjectName" value="POTOMOTOR"/>
+    <booleanAttribute key="org.eclipse.tcf.debug.RunLocalAgent" value="false"/>
+    <booleanAttribute key="org.eclipse.tcf.debug.RunLocalServer" value="false"/>
+    <booleanAttribute key="org.eclipse.tcf.debug.UseLocalAgent" value="false"/>
+    <stringAttribute key="org.eclipse.tcf.debug.executable_name" value="${workspace_loc}/POTOMOTOR/TriCore Debug (TASKING)/POTOMOTOR.elf"/>
+    <stringAttribute key="sessionID" value="57513735-9dc2-4d96-96a7-d622351637e7"/>
+</launchConfiguration>
