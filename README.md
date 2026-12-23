@@ -42,7 +42,7 @@ The FOC prototype is in `AURIX_BLDC_control/Cpu0_Main.c` and is configured for t
 
 Add the FOC schematic photo at `images/foc-schematic.png` to display it here.
 
-![AURIX FOC schematic](images/foc-schematic.png)
+![AURIX FOC schematic](images/pmsm_foc.png)
 
 ## Repository structure
 
